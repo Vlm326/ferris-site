@@ -38,7 +38,7 @@ async fn index() -> Html<String> {
 
         .top-bar {
             height: 56px;
-            background-color: #00ADD8;
+            background-color: #D34516;
             display: flex;
             align-items: center;
             padding: 0 24px;
@@ -61,7 +61,7 @@ async fn index() -> Html<String> {
         .title {
             font-size: 56px;
             font-weight: 900;
-            color: #00ADD8;
+            color: #D34516;
             letter-spacing: 4px;
             margin-bottom: 32px;
         }
